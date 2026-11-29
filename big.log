@@ -43154,3 +43154,6 @@
 {"ts":"2026-11-29T22:00:20.207Z","ip":"62.60.130.148","event":"ratelimited","reason":"global"}
 {"ts":"2026-11-29T22:08:08.173Z","ip":"167.71.253.224","event":"ratelimited","reason":"global"}
 {"ts":"2026-11-29T22:17:32.054Z","ip":"95.31.48.66","event":"ratelimited","reason":"global"}
+{"ts":"2026-11-29T22:41:05.124Z","ip":"94.228.8.217","event":"ratelimited","reason":"global"}
+{"ts":"2026-11-29T22:45:06.329Z","ip":"85.217.140.32","event":"ratelimited","reason":"global"}
+{"ts":"2026-11-29T22:45:16.499Z","ip":"176.53.159.196","event":"ratelimited","reason":"global"}
