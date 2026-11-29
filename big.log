@@ -43100,3 +43100,8 @@
 {"ts":"2026-11-29T17:01:58.819Z","ip":"154.159.252.13","event":"ratelimited","reason":"global"}
 {"ts":"2026-11-29T17:03:08.478Z","ip":"58.56.204.118","event":"ratelimited","reason":"global"}
 {"ts":"2026-11-29T17:04:36.130Z","ip":"104.244.79.113","event":"ratelimited","reason":"global"}
+{"ts":"2026-11-29T17:25:54.752Z","ip":"190.177.91.93","event":"ratelimited","reason":"global"}
+{"ts":"2026-11-29T17:29:29.464Z","ip":"190.177.91.93","event":"ratelimited","reason":"global"}
+{"ts":"2026-11-29T17:38:57.648Z","ip":"66.132.224.229","event":"ratelimited","reason":"global"}
+{"ts":"2026-11-29T17:50:16.184Z","ip":"176.53.159.196","event":"ratelimited","reason":"global"}
+{"ts":"2026-11-29T17:51:04.480Z","ip":"80.94.92.234","event":"ratelimited","reason":"global"}
