@@ -43066,3 +43066,8 @@
 {"ts":"2026-11-29T12:33:16.923Z","ip":"92.118.39.75","event":"ratelimited","reason":"global"}
 {"ts":"2026-11-29T12:38:36.569Z","ip":"62.60.130.148","event":"ratelimited","reason":"global"}
 {"ts":"2026-11-29T12:48:38.120Z","ip":"62.60.130.219","event":"ratelimited","reason":"global"}
+{"ts":"2026-11-29T12:54:53.471Z","ip":"104.234.41.32","event":"ratelimited","reason":"global"}
+{"ts":"2026-11-29T12:57:20.273Z","ip":"148.222.217.48","event":"ratelimited","reason":"global"}
+{"ts":"2026-11-29T12:58:36.510Z","ip":"62.60.130.148","event":"ratelimited","reason":"global"}
+{"ts":"2026-11-29T13:02:49.817Z","ip":"2.57.122.150","event":"ratelimited","reason":"global"}
+{"ts":"2026-11-29T13:17:03.507Z","ip":"177.92.255.147","event":"ratelimited","reason":"global"}
