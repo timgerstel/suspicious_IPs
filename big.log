@@ -43228,3 +43228,8 @@
 {"ts":"2026-11-30T06:41:20.252Z","ip":"62.60.130.219","event":"ratelimited","reason":"global"}
 {"ts":"2026-11-30T06:48:44.269Z","ip":"199.165.159.209","event":"ratelimited","reason":"global"}
 {"ts":"2026-11-30T06:51:12.843Z","ip":"62.60.130.148","event":"ratelimited","reason":"global"}
+{"ts":"2026-11-30T06:53:01.053Z","ip":"45.63.4.69","event":"ratelimited","reason":"global"}
+{"ts":"2026-11-30T06:56:49.668Z","ip":"125.128.60.149","event":"ratelimited","reason":"global"}
+{"ts":"2026-11-30T06:57:38.090Z","ip":"85.217.140.52","event":"ratelimited","reason":"global"}
+{"ts":"2026-11-30T07:11:56.526Z","ip":"85.217.149.45","event":"ratelimited","reason":"global"}
+{"ts":"2026-11-30T07:14:07.291Z","ip":"66.240.223.208","event":"ratelimited","reason":"global"}
