@@ -44923,3 +44923,10 @@
 {"ts":"2026-12-02T17:19:50.031Z","ip":"80.94.92.55","event":"ratelimited","reason":"global"}
 {"ts":"2026-12-02T17:20:57.296Z","ip":"85.93.45.33","event":"ratelimited","reason":"global"}
 {"ts":"2026-12-02T17:20:59.217Z","ip":"60.29.128.122","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-02T17:22:36.978Z","ip":"85.217.149.41","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-02T17:36:51.940Z","ip":"176.53.159.196","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-02T17:37:11.609Z","ip":"49.124.152.216","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-02T17:37:12.737Z","ip":"46.188.52.59","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-02T17:39:01.909Z","ip":"186.239.41.74","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-02T17:42:02.210Z","ip":"222.126.106.2","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-02T17:42:03.702Z","ip":"177.174.0.3","event":"ratelimited","reason":"global"}
