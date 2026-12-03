@@ -45134,3 +45134,15 @@
 {"ts":"2026-12-03T01:21:36.233Z","ip":"122.160.103.228","event":"ratelimited","reason":"global"}
 {"ts":"2026-12-03T01:21:37.817Z","ip":"223.75.156.89","event":"ratelimited","reason":"global"}
 {"ts":"2026-12-03T01:22:01.029Z","ip":"120.83.111.70","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-03T01:28:08.034Z","ip":"80.94.95.116","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-03T01:28:42.078Z","ip":"184.105.247.254","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-03T01:29:52.356Z","ip":"184.105.247.254","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-03T01:30:33.335Z","ip":"139.213.240.6","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-03T01:31:04.703Z","ip":"194.180.49.36","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-03T01:38:20.936Z","ip":"80.94.95.116","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-03T01:38:50.994Z","ip":"14.36.5.203","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-03T01:38:52.623Z","ip":"179.185.227.77","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-03T01:42:41.262Z","ip":"2.57.121.25","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-03T01:42:57.260Z","ip":"70.166.167.50","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-03T01:48:33.095Z","ip":"80.94.95.116","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-03T01:51:04.113Z","ip":"12.5.181.107","event":"ratelimited","reason":"global"}
