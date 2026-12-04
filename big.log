@@ -45754,3 +45754,8 @@
 {"ts":"2026-12-04T09:15:19.678Z","ip":"8.134.34.35","event":"ratelimited","reason":"global"}
 {"ts":"2026-12-04T09:19:17.977Z","ip":"45.14.108.81","event":"ratelimited","reason":"global"}
 {"ts":"2026-12-04T09:21:41.546Z","ip":"45.14.108.78","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-04T09:28:32.993Z","ip":"176.53.159.196","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-04T09:32:46.791Z","ip":"78.128.112.74","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-04T09:34:10.124Z","ip":"65.49.1.212","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-04T09:42:00.509Z","ip":"217.41.0.87","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-04T09:50:37.947Z","ip":"85.217.140.15","event":"ratelimited","reason":"global"}
