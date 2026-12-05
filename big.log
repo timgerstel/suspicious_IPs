@@ -45996,3 +45996,10 @@
 {"ts":"2026-12-05T04:04:27.548Z","ip":"216.25.90.10","event":"ratelimited","reason":"global"}
 {"ts":"2026-12-05T04:12:08.804Z","ip":"138.226.239.233","event":"ratelimited","reason":"global"}
 {"ts":"2026-12-05T04:14:30.651Z","ip":"176.53.159.196","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-05T04:22:41.801Z","ip":"138.226.239.234","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-05T04:32:10.533Z","ip":"195.96.139.126","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-05T04:32:10.813Z","ip":"159.65.219.252","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-05T04:34:37.763Z","ip":"138.226.239.234","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-05T04:35:17.724Z","ip":"101.66.165.103","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-05T04:42:44.921Z","ip":"138.226.239.234","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-05T04:51:46.204Z","ip":"183.83.196.230","event":"ratelimited","reason":"global"}
