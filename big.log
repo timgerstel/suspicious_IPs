@@ -12476,3 +12476,10 @@
 {"ts":"2026-12-22T08:33:19.271Z","ip":"77.90.185.29","event":"ratelimited","reason":"global"}
 {"ts":"2026-12-22T08:37:29.394Z","ip":"77.90.185.29","event":"ratelimited","reason":"global"}
 {"ts":"2026-12-22T08:42:27.972Z","ip":"101.47.20.56","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-22T08:49:38.050Z","ip":"91.231.218.149","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-22T08:59:35.013Z","ip":"86.38.187.93","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-22T09:01:17.246Z","ip":"5.226.140.61","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-22T09:06:28.661Z","ip":"185.180.141.43","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-22T09:06:28.696Z","ip":"185.180.141.42","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-22T09:06:28.731Z","ip":"185.180.141.44","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-22T09:06:28.958Z","ip":"185.180.141.45","event":"ratelimited","reason":"global"}
