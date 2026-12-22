@@ -12445,3 +12445,8 @@
 {"ts":"2026-12-22T05:56:55.273Z","ip":"2.57.122.150","event":"ratelimited","reason":"global"}
 {"ts":"2026-12-22T06:05:24.300Z","ip":"111.42.183.124","event":"ratelimited","reason":"global"}
 {"ts":"2026-12-22T06:05:39.802Z","ip":"101.47.8.188","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-22T06:18:33.287Z","ip":"173.181.70.239","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-22T06:19:12.271Z","ip":"64.62.197.76","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-22T06:25:12.237Z","ip":"80.94.95.118","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-22T06:26:22.199Z","ip":"80.94.95.118","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-22T06:39:05.006Z","ip":"104.248.6.99","event":"ratelimited","reason":"global"}
