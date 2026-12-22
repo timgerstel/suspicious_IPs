@@ -12499,3 +12499,4 @@
 {"ts":"2026-12-22T10:57:52.429Z","ip":"80.94.95.118","event":"ratelimited","reason":"global"}
 {"ts":"2026-12-22T10:59:57.820Z","ip":"45.63.2.160","event":"ratelimited","reason":"global"}
 {"ts":"2026-12-22T11:10:39.647Z","ip":"31.97.117.102","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-22T11:39:47.435Z","ip":"85.155.15.188","event":"ratelimited","reason":"global"}
