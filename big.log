@@ -12459,3 +12459,5 @@
 {"ts":"2026-12-22T07:11:40.296Z","ip":"5.226.140.61","event":"ratelimited","reason":"global"}
 {"ts":"2026-12-22T07:13:52.312Z","ip":"92.118.39.56","event":"ratelimited","reason":"global"}
 {"ts":"2026-12-22T07:14:16.422Z","ip":"152.32.189.59","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-22T07:25:34.949Z","ip":"69.5.169.163","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-22T07:30:40.645Z","ip":"86.237.103.180","event":"ratelimited","reason":"global"}
