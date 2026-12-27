@@ -13844,3 +13844,10 @@
 {"ts":"2026-12-27T12:49:05.996Z","ip":"176.88.87.214","event":"ratelimited","reason":"global"}
 {"ts":"2026-12-27T12:51:51.353Z","ip":"77.239.124.225","event":"ratelimited","reason":"global"}
 {"ts":"2026-12-27T13:00:00.315Z","ip":"85.217.140.52","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-27T13:16:47.260Z","ip":"177.249.172.25","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-27T13:18:45.030Z","ip":"193.47.62.147","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-27T13:25:56.085Z","ip":"103.124.196.157","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-27T13:27:12.940Z","ip":"103.124.196.157","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-27T13:35:37.831Z","ip":"77.90.185.29","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-27T13:37:24.146Z","ip":"138.226.239.234","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-27T13:38:34.282Z","ip":"38.51.220.106","event":"ratelimited","reason":"global"}
