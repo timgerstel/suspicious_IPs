@@ -13952,3 +13952,9 @@
 {"ts":"2026-12-27T21:41:35.339Z","ip":"176.39.4.2","event":"ratelimited","reason":"global"}
 {"ts":"2026-12-27T21:43:23.899Z","ip":"176.39.4.2","event":"ratelimited","reason":"global"}
 {"ts":"2026-12-27T21:47:43.626Z","ip":"160.19.165.210","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-27T22:16:30.669Z","ip":"119.92.70.82","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-27T22:21:40.734Z","ip":"77.239.124.17","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-27T22:22:32.625Z","ip":"77.90.185.29","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-27T22:23:52.683Z","ip":"216.226.77.10","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-27T22:31:16.833Z","ip":"77.90.185.29","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-27T22:42:00.088Z","ip":"124.221.167.117","event":"ratelimited","reason":"global"}
