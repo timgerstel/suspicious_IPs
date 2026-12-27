@@ -13915,3 +13915,10 @@
 {"ts":"2026-12-27T18:42:01.740Z","ip":"85.198.19.251","event":"ratelimited","reason":"global"}
 {"ts":"2026-12-27T18:42:21.967Z","ip":"45.128.121.65","event":"ratelimited","reason":"global"}
 {"ts":"2026-12-27T18:42:27.547Z","ip":"77.90.185.14","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-27T18:46:07.304Z","ip":"106.12.178.108","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-27T18:46:34.799Z","ip":"20.12.41.6","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-27T18:53:41.359Z","ip":"106.12.178.108","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-27T19:00:59.385Z","ip":"106.12.178.108","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-27T19:03:05.767Z","ip":"119.156.28.157","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-27T19:08:03.845Z","ip":"106.12.178.108","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-27T19:14:45.944Z","ip":"106.12.178.108","event":"ratelimited","reason":"global"}
