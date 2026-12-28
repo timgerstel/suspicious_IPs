@@ -14015,3 +14015,9 @@
 {"ts":"2026-12-28T05:31:34.499Z","ip":"172.104.215.178","event":"ratelimited","reason":"global"}
 {"ts":"2026-12-28T05:41:21.009Z","ip":"106.227.75.197","event":"ratelimited","reason":"global"}
 {"ts":"2026-12-28T06:08:53.852Z","ip":"187.194.140.116","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-28T06:18:02.568Z","ip":"134.209.104.151","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-28T06:24:05.445Z","ip":"14.103.116.87","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-28T06:33:22.438Z","ip":"187.194.140.116","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-28T06:35:40.972Z","ip":"45.79.115.134","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-28T06:36:51.496Z","ip":"213.177.179.91","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-28T06:42:16.873Z","ip":"197.17.17.72","event":"ratelimited","reason":"global"}
