@@ -14014,3 +14014,4 @@
 {"ts":"2026-12-28T05:11:39.927Z","ip":"182.253.156.173","event":"ratelimited","reason":"global"}
 {"ts":"2026-12-28T05:31:34.499Z","ip":"172.104.215.178","event":"ratelimited","reason":"global"}
 {"ts":"2026-12-28T05:41:21.009Z","ip":"106.227.75.197","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-28T06:08:53.852Z","ip":"187.194.140.116","event":"ratelimited","reason":"global"}
