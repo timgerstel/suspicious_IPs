@@ -14398,3 +14398,10 @@
 {"ts":"2026-12-29T07:01:51.443Z","ip":"85.217.149.65","event":"ratelimited","reason":"global"}
 {"ts":"2026-12-29T07:09:56.782Z","ip":"189.165.9.205","event":"ratelimited","reason":"global"}
 {"ts":"2026-12-29T07:14:05.785Z","ip":"85.217.149.20","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-29T07:16:00.053Z","ip":"107.180.88.176","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-29T07:16:54.394Z","ip":"35.210.70.39","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-29T07:25:34.757Z","ip":"189.165.9.205","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-29T07:33:13.334Z","ip":"77.90.185.29","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-29T07:38:40.154Z","ip":"138.226.239.233","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-29T07:40:55.470Z","ip":"189.165.9.205","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-29T07:42:11.833Z","ip":"77.239.124.17","event":"ratelimited","reason":"global"}
