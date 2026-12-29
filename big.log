@@ -14436,3 +14436,5 @@
 {"ts":"2026-12-29T10:30:19.606Z","ip":"77.90.185.14","event":"ratelimited","reason":"global"}
 {"ts":"2026-12-29T10:36:20.819Z","ip":"83.235.16.111","event":"ratelimited","reason":"global"}
 {"ts":"2026-12-29T10:39:10.467Z","ip":"103.43.191.43","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-29T10:58:44.884Z","ip":"85.217.140.19","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-29T11:07:39.306Z","ip":"85.217.149.55","event":"ratelimited","reason":"global"}
