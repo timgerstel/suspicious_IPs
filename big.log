@@ -14433,3 +14433,6 @@
 {"ts":"2026-12-29T10:09:09.737Z","ip":"216.25.90.110","event":"ratelimited","reason":"global"}
 {"ts":"2026-12-29T10:11:20.875Z","ip":"189.165.9.205","event":"ratelimited","reason":"global"}
 {"ts":"2026-12-29T10:14:17.653Z","ip":"197.8.161.100","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-29T10:30:19.606Z","ip":"77.90.185.14","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-29T10:36:20.819Z","ip":"83.235.16.111","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-29T10:39:10.467Z","ip":"103.43.191.43","event":"ratelimited","reason":"global"}
