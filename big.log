@@ -15133,3 +15133,5 @@
 {"ts":"2026-12-31T21:29:31.747Z","ip":"103.82.21.8","event":"ratelimited","reason":"global"}
 {"ts":"2026-12-31T21:39:37.869Z","ip":"91.196.152.23","event":"ratelimited","reason":"global"}
 {"ts":"2026-12-31T21:41:09.246Z","ip":"106.52.76.112","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-31T21:55:51.434Z","ip":"77.239.124.210","event":"ratelimited","reason":"global"}
+{"ts":"2026-12-31T22:06:06.655Z","ip":"43.167.4.127","event":"ratelimited","reason":"global"}
